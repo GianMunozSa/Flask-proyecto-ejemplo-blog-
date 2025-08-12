@@ -1,0 +1,9 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    {% if post_id %}
+        <p>Modificando post {{post_id}}</p>
+    {% else %}
+        Nuevo Post
+    {% endif %}
+{%endblock body%}

@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    line-height: 1.5;
+}
+
+/* .sidebar{
+    background: rgb(216, 212, 212);
+}
+
+#b{
+    display: flex;
+    justify-content: center;
+} */
+
+h1,h2,h3,h4{
+    margin: 1em 0 .5em;
+}
+
+h1{
+    font-size: 2em;
+}
+
+h2{
+    font-size: 1.5em;
+}
+
+h3{
+    font-size: 1.2em;
+}
+
+ul,ol {
+    margin: 1em 0;
+    padding-left: 40px;
+}
+
+p,figure{
+    margin: 1em 0;
+}
+
+a img {
+    border: none;
+}
+
+sup,sub{
+    line-height: 0;
+}
